@@ -1,4 +1,4 @@
-// Problem : A small banking system ..
+// Problem : A small bank system ..
 
 import java.util.Scanner;
 
